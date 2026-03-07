@@ -215,5 +215,38 @@ Use TensorFlow Lite for mobile apps or TensorFlow.js for web apps to make predic
 **Step 1: Save Model to Google Drive**
 <img width="1200" height="544" alt="image" src="https://github.com/user-attachments/assets/767cba04-daee-49a6-bb45-6e1ef2dd42ba" />
 
+ <br>
+<br>
+
+**Step 2: Load Saved Model**
+ <br>
+ <img width="1010" height="180" alt="image" src="https://github.com/user-attachments/assets/e90f26b2-b94d-49bd-bc8f-2bea6776f7db" />
 
 
+
+# Guide Questions (Student Explanation & Reflection)
+
+
+**1. What signs indicated overfitting in your first model?**
+Overfitting was indicated by the training accuracy being much higher than the validation accuracy and the training loss continuing to decrease while validation loss fluctuated or stopped improving.
+
+**2. How did data augmentation affect validation accuracy?**
+Data augmentation helped slightly improve validation accuracy and made the model more robust by exposing it to varied versions of the training images, though it also slowed down the initial learning.
+
+**3. What is the purpose of dropout layers?**
+Dropout layers randomly deactivate neurons during training, which prevents the model from relying too heavily on specific features and reduces overfitting, helping it generalize better to new data.
+
+**4. Why does data augmentation improve generalization?**
+Data augmentation creates new variations of images, allowing the model to learn features that are invariant to transformations like rotation, flipping, or zooming, which makes it more capable of handling unseen data.
+
+**5. Compare accuracy before and after improvements.**
+Before improvements, validation accuracy was around 44%, but after adding data augmentation and dropout, accuracy increased and the model generalized better, showing higher and more stable validation performance.
+
+**6. Which technique contributed most to improvement?**
+Transfer learning or using a pre-trained model typically contributes the most improvement because it allows the model to leverage learned features from large datasets, which is more effective than training a small CNN from scratch.
+
+**7. Why is saving the model important?**
+Saving the model preserves the trained weights and architecture so it can be reloaded later without retraining, which is essential for deployment and repeated experiments.
+
+**8. How can this model be deployed in a real-world system?**
+This model can be deployed in a mobile or web application to classify images in real-time, for example in plant species identification apps, by loading the saved model and using it to make predictions on new user-uploaded images.
