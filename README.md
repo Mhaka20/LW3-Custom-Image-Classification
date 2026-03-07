@@ -107,7 +107,68 @@ Drive**
 <br>
 
 
+# Guide Questions (Student Reflection & Explanation)
+
+**1. Dataset Preparation**
+
+Q: How did you organize your dataset in Google Drive?
+I created a main folder ImageDataset and placed each class of images in its own subfolder, which TensorFlow uses as labels.
+
+Q: Why is folder structure important for TensorFlow image loading?
+TensorFlow assigns labels based on subfolder names, so a proper structure ensures correct labeling and avoids errors.
+
+**2. Model Training**
+
+Q: What is the role of convolutional layers in image classification?
+Convolutional layers extract features like edges and shapes, which are used by the model to classify images.
+
+Q: Why do we split data into training and validation sets?
+Training data teaches the model, while validation data checks performance on unseen images to detect overfitting.
+
+**3. Performance Analysis**
+
+Q: What accuracy did your model achieve?
+Training accuracy reached ~99%, but validation accuracy stayed around 47%, showing overfitting.
+
+Q: How did the number of images affect the model’s performance?
+Having ~250 images per class was enough for training but limited, leading to overfitting and low validation accuracy.
+
+**4. Critical Thinking**
+
+Q: What challenges did you encounter while using your own dataset?
+Challenges included varying image quality, slight class imbalance, slow Drive loading, and overfitting.
+
+Q: How can data augmentation improve your model?
+It creates variations of images (flip, rotate, zoom) to increase diversity, reduce overfitting, and improve generalization.
+
+**5. Application**
+
+Q: Suggest a real-world application for your trained model.
+It can identify plant species from photos for gardening, agriculture, or environmental monitoring.
+
+Q: How can this system be integrated into a mobile or web application?
+Use TensorFlow Lite for mobile apps or TensorFlow.js for web apps to make predictions on uploaded images in real-time.
 
 
+
+# Part 3: Visualizing Training Results & Detecting Overfitting
+
+**Step 1: Plot Training vs Validation Accuracy and Loss**
+<img width="916" height="723" alt="image" src="https://github.com/user-attachments/assets/7106851f-7fb1-4b19-a884-d35c1c5d1773" />
+
+<br>
+<br>
+
+# Part 4: Applying Data Augmentation
+
+**Step 1: Create Data Augmentation Layer**
+<br>
+<img width="350" height="128" alt="image" src="https://github.com/user-attachments/assets/eea66a0e-5b25-45f8-b298-f168fc48785b" />
+
+<br>
+<br>
+
+
+**Step 2: Visualize Augmented Images**
 
 
