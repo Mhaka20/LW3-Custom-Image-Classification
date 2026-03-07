@@ -4,7 +4,10 @@ TensorFlow Using Personal Image Datasets from Google Drive
 
 
 
-
+<br>
+<br>
+<br>
+<br>
 
 
 **Part 1: Preparing and Loading Custom Images from Google
