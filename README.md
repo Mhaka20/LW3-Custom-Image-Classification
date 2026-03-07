@@ -170,5 +170,41 @@ Use TensorFlow Lite for mobile apps or TensorFlow.js for web apps to make predic
 
 
 **Step 2: Visualize Augmented Images**
+<br>
+<img width="631" height="694" alt="image" src="https://github.com/user-attachments/assets/419a1fd4-222f-4397-a748-e7fd36902034" />
+
+<br>
+<br>
+
+# Part 5: Reducing Overfitting Using Dropout
+
+**Step 1: Build an improved CNN Model**
+<br>
+<img width="811" height="449" alt="image" src="https://github.com/user-attachments/assets/b038ef5d-d18e-4259-8ccf-d3cd76150fcc" />
+
+<br>
+<br>
+
+# Part 6: Compile and Train the Improved Model
+
+**Step 1: Compile Model**
+<br>
+<img width="780" height="205" alt="image" src="https://github.com/user-attachments/assets/64fdecca-d3b2-463d-a016-57118a12d46e" />
+
+<br>
+<br>
+
+**Step 2: Train Model**
+<br>
+<img width="1076" height="665" alt="image" src="https://github.com/user-attachments/assets/c5333027-f073-4a87-94e0-c291551fe632" />
+
+<br>
+<br>
+
+**Step 3: Visualize Improved Training Results**
+<br>
+<img width="595" height="244" alt="image" src="https://github.com/user-attachments/assets/fe5220f4-7a2d-429a-8f15-8a5dc16833b0" height="500" width="500" />
+
+
 
 
