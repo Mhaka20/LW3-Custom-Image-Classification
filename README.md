@@ -203,8 +203,17 @@ Use TensorFlow Lite for mobile apps or TensorFlow.js for web apps to make predic
 
 **Step 3: Visualize Improved Training Results**
 <br>
-<img width="595" height="244" alt="image" src="https://github.com/user-attachments/assets/fe5220f4-7a2d-429a-8f15-8a5dc16833b0" height="500" width="500" />
+<img width="955" height="752" alt="image" src="https://github.com/user-attachments/assets/6201d814-18d1-48a0-97b5-9df84e865b3e" />
 
+
+# Part 7: Predict on New Data
+
+<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/fe5220f4-7a2d-429a-8f15-8a5dc16833b0" />
+
+# Part 8: Save and Reuse the Model
+
+**Step 1: Save Model to Google Drive**
+<img width="1200" height="544" alt="image" src="https://github.com/user-attachments/assets/767cba04-daee-49a6-bb45-6e1ef2dd42ba" />
 
 
 
